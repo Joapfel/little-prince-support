@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Der kleine Prinz – Reise zwischen den Sternen</title>
+  <style>
+    :root {
+      --paper: #f6efe0;
+      --ink: #252b3b;
+      --muted: #585f70;
+      --accent: #7f6084;
+      --card: rgba(255, 252, 245, 0.85);
+      --border: rgba(37, 43, 59, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+    h1 {
+      font-size: 2.2rem;
+      margin: 0 0 8px;
+      letter-spacing: -0.01em;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 1.05rem;
+      margin: 0 0 32px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 20px;
+    }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: #fff;
+      background: var(--ink);
+    }
+    .btn.secondary {
+      background: transparent;
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    footer {
+      margin-top: 36px;
+      font-size: 0.9rem;
+      color: var(--muted);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Der kleine Prinz</h1>
+    <p class="subtitle">Reise zwischen den Sternen · iOS-Spiel von Johannes Krämer</p>
+
+    <section class="card">
+      <p>
+        Ein ruhiges 3D-Bilderbuch zum Selberspielen – frei nach dem Klassiker von Antoine de Saint-Exupéry.
+        Kümmere dich auf Asteroid B-612 um Vulkane, Affenbrotbäume und die Rose und reise über die sechs
+        Planeten vom König bis zum Geografen.
+      </p>
+      <p>
+        Ohne Werbung, ohne In-App-Käufe, ohne Benutzerkonto und vollständig offline spielbar.
+      </p>
+      <div class="links">
+        <a class="btn" href="./support.html">Support &amp; Hilfe</a>
+        <a class="btn secondary" href="./privacy-policy.html">Datenschutzerklärung</a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Johannes Krämer · Kontakt: <a href="mailto:jojokr94@gmail.com">jojokr94@gmail.com</a>
+    </footer>
+  </main>
+</body>
+</html>
